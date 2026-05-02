@@ -1,0 +1,350 @@
+/* ===================================
+   PREMIUM COURSE CARDS STYLING
+   Modern design inspired by Udemy, Coursera, MasterClass
+   Brand Color: #9144ff
+   =================================== */
+
+/* Override default course card styles from main CSS */
+.course-card .card {
+    border: none !important;
+    border-radius: 20px !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+.course-card .card:hover {
+    box-shadow: none !important;
+}
+
+.course-card .card .card-img-top {
+    border-radius: 20px 20px 0 0 !important;
+}
+
+/* Course Card Container */
+.course-card {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+    margin-bottom: 24px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.course-card[style*="display: none"] {
+    opacity: 0;
+    transform: scale(0.95);
+}
+
+/* Premium Course Card - Higher specificity to override default styles */
+.course-card .premium-course-card {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border-radius: 20px !important;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    border: 1px solid rgba(145, 68, 255, 0.08) !important;
+    box-shadow: 
+        0 4px 20px rgba(0, 0, 0, 0.06),
+        0 1px 3px rgba(0, 0, 0, 0.1) !important;
+    backdrop-filter: blur(10px);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.course-card .premium-course-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, 
+        rgba(145, 68, 255, 0.02) 0%, 
+        rgba(255, 255, 255, 0.05) 50%, 
+        rgba(145, 68, 255, 0.02) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.course-card .premium-course-card:hover {
+    transform: translateY(-12px) scale(1.02) !important;
+    box-shadow: 
+        0 20px 60px rgba(145, 68, 255, 0.15),
+        0 8px 25px rgba(0, 0, 0, 0.1) !important;
+    border-color: rgba(145, 68, 255, 0.2) !important;
+}
+
+/* Course Card Link */
+.course-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.course-card-link:hover {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Course Image Section */
+.course-image-wrapper {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 20px 20px 0 0;
+}
+
+.course-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.premium-course-card:hover .course-image {
+    transform: scale(1.05);
+}
+
+/* Glass Overlay */
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        180deg, 
+        rgba(0, 0, 0, 0) 0%, 
+        rgba(0, 0, 0, 0.1) 70%, 
+        rgba(0, 0, 0, 0.3) 100%
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.premium-course-card:hover .image-overlay {
+    opacity: 1;
+}
+
+/* Badges */
+.course-type-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+
+.live-badge {
+    background: linear-gradient(135deg, #9144ff 0%, #7c3aed 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(145, 68, 255, 0.4);
+}
+
+.recorded-badge {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4);
+}
+
+.course-feature-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+
+.course-category-tag {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.9);
+    color: #374151;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.3s ease;
+}
+
+/* Course Content Section */
+.course-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-grow: 1;
+    position: relative;
+    z-index: 2;
+}
+
+.course-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827 !important;
+    line-height: 1.3;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 48px;
+    transition: color 0.3s ease;
+}
+
+.premium-course-card:hover .course-title {
+    color: #9144ff !important;
+}
+
+.instructor-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #374151 !important;
+    font-weight: 600;
+}
+
+.instructor-info i {
+    color: #9144ff;
+    font-size: 12px;
+}
+
+/* Rating Section */
+.course-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0;
+}
+
+.rating-stars {
+    display: flex;
+    gap: 2px;
+}
+
+.rating-stars i {
+    font-size: 14px;
+    color: #fbbf24;
+}
+
+.rating-number {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827 !important;
+}
+
+.rating-count {
+    font-size: 12px;
+    color: #6b7280 !important;
+}
+
+/* Course Meta Info */
+.course-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 8px 0;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #374151 !important;
+    font-weight: 600;
+}
+
+.meta-item i {
+    color: #9144ff;
+    font-size: 11px;
+}
+
+/* Enrollment Info */
+.enrollment-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, rgba(34, 197, 94, 0.05) 100%);
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #059669;
+    margin: 8px 0;
+}
+
+.enrollment-info i {
+    font-size: 11px;
+}
+
+/* Price Section */
+.course-price {
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid rgba(145, 68, 255, 0.1);
+}
+
+.price-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.current-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111827 !important;
+}
+
+.original-price {
+    font-size: 16px;
+    color: #9ca3af !important;
+    text-decoration: line-through;
+    font-weight: 500;
+}
+
+.discount-badge {
+    padding: 4px 8px;
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white !important;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}

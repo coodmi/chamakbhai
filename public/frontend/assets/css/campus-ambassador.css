@@ -1,0 +1,261 @@
+/* Campus Ambassador Application Form Styles */
+
+/* Clean, modern styling with brand colors */
+.campus-ambassador-section {
+    background: #f8f9fa;
+    position: relative;
+    overflow: hidden;
+}
+
+.campus-ambassador-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(145, 68, 255, 0.03) 0%, rgba(145, 68, 255, 0.01) 100%);
+    z-index: 1;
+}
+
+/* Subtle floating animation */
+.campus-ambassador-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(145, 68, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(145, 68, 255, 0.03) 0%, transparent 50%);
+    animation: float 8s ease-in-out infinite;
+    z-index: 1;
+}
+
+@keyframes float {
+    0%, 100% { opacity: 0.5; transform: translateY(0px); }
+    50% { opacity: 0.8; transform: translateY(-10px); }
+}
+
+/* Clean form card styling */
+.application-card {
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(145, 68, 255, 0.1);
+    position: relative;
+    z-index: 2;
+}
+
+/* Clean form controls */
+.form-control {
+    background: #ffffff;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-control:focus {
+    background: #ffffff;
+    border-color: #9144ff;
+    box-shadow: 0 0 0 3px rgba(145, 68, 255, 0.1);
+    transform: translateY(-1px);
+}
+
+/* Clean button styling */
+.btn-submit {
+    background: linear-gradient(135deg, #9144ff 0%, #7c3aed 100%);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(145, 68, 255, 0.2);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-submit::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.btn-submit:hover::before {
+    left: 100%;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(145, 68, 255, 0.3);
+}
+
+/* Social media section clean styling */
+.social-media-section {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    position: relative;
+}
+
+.social-media-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+        transparent 0%,
+        rgba(145, 68, 255, 0.2) 50%,
+        transparent 100%);
+}
+
+/* File upload clean styling */
+.file-upload-label {
+    background: #f8f9fa;
+    border: 2px dashed #dee2e6;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.file-upload-label::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg,
+        rgba(145, 68, 255, 0.05) 0%,
+        transparent 50%,
+        rgba(145, 68, 255, 0.02) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.file-upload-label:hover::before {
+    opacity: 1;
+}
+
+.file-upload-label:hover {
+    background: #e9ecef;
+    border-color: #9144ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(145, 68, 255, 0.1);
+}
+
+/* Alert clean styling */
+.alert {
+    border: 1px solid;
+    position: relative;
+}
+
+.alert-success {
+    background: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-danger {
+    background: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+/* Responsive enhancements */
+@media (max-width: 768px) {
+    .campus-ambassador-section {
+        padding: 100px 0 60px;
+    }
+    
+    .application-card {
+        margin: 20px;
+        padding: 30px 20px;
+        border-radius: 15px;
+    }
+    
+    .application-title {
+        font-size: 2rem;
+    }
+    
+    .btn-submit {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .application-card {
+        margin: 15px;
+        padding: 25px 15px;
+    }
+    
+    .application-title {
+        font-size: 1.75rem;
+    }
+    
+    .form-control {
+        padding: 10px 14px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Loading animation for form submission */
+.btn-submit.loading {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.btn-submit.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid transparent;
+    border-top: 2px solid #fff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Enhanced focus states for accessibility */
+.form-control:focus,
+.btn-submit:focus,
+.file-upload-label:focus {
+    outline: 2px solid #9144ff;
+    outline-offset: 2px;
+}
+
+/* Smooth scrolling for form sections */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(145, 68, 255, 0.5);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(145, 68, 255, 0.7);
+}

@@ -1,0 +1,1932 @@
+<!doctype html>
+<html lang="en">
+  <head>
+      <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-K99PD24P');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ElitePros - Best Learning Platform in Bangladesh</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      :root {
+        --primary-color: #6900FF;
+        --primary-light: #F0E6FF;
+        --success-green: #B0EF8F;
+        --dark-bg: #2B0066;
+      }
+      
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        overflow-x: hidden;
+      }
+      
+      .top-bar {
+        background-color: #f8f9fa;
+        border-bottom: 1px solid #e9ecef;
+        padding: 8px 0;
+        font-size: 14px;
+      }
+      
+      .top-bar-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      
+      .welcome-text {
+        color: #333;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      
+      .top-links a {
+        color: #555;
+        text-decoration: none;
+        margin-left: 20px;
+        transition: color 0.3s;
+        display: inline-block;
+      }
+      
+      .top-links a:hover {
+        color: var(--primary-color);
+      }
+      
+      .nav-logo {
+        font-weight: 700;
+        font-size: 24px;
+        color: var(--primary-color);
+        text-decoration: none;
+      }
+      
+      .navbar-nav .nav-link {
+        color: #333;
+        font-weight: 500;
+        padding: 8px 15px;
+        transition: color 0.3s;
+      }
+      
+      .navbar-nav .nav-link:hover {
+        color: var(--primary-color);
+      }
+      
+      .navbar-toggler {
+        border-color: rgba(255,255,255,0.5);
+      }
+      .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+      }
+      
+      @media (min-width: 992px) {
+        .navbar .container {
+          display: flex;
+          flex-wrap: nowrap;
+          align-items: center;
+        }
+        
+        .navbar-collapse {
+          display: flex !important;
+          flex-basis: auto;
+          justify-content: space-between;
+          align-items: center;
+        }
+        
+        .navbar-nav {
+          flex-direction: row;
+          margin-left: auto;
+          margin-right: auto;
+        }
+        
+        .navbar-nav .nav-item {
+          white-space: nowrap;
+        }
+        
+        .right-side-wrapper {
+          display: flex;
+          align-items: center;
+          gap: 15px;
+          flex-shrink: 0;
+        }
+        
+        .search-box {
+          width: 220px;
+          margin-right: 0 !important;
+        }
+        
+        .btn-group {
+          width: auto;
+        }
+      }
+      
+      @media (max-width: 991.98px) {
+        .top-bar-content {
+          flex-direction: column;
+          text-align: center;
+          gap: 5px;
+        }
+        
+        .top-links {
+          margin-top: 0;
+        }
+        
+        .top-links a {
+          margin: 0 10px;
+        }
+        
+        .navbar-collapse {
+          background: #000;
+          padding: 1rem;
+          border-radius: 10px;
+          margin-top: 10px;
+        }
+        
+        .search-box {
+          width: 100%;
+          margin: 10px 0;
+        }
+        
+        .right-side-wrapper {
+          flex-direction: column;
+          width: 100%;
+        }
+        
+        .search-box {
+          width: 100%;
+        }
+        
+        .btn-group {
+          width: 100%;
+        }
+        
+        .btn-primary-custom {
+          width: 100%;
+        }
+
+        .hero-title {
+          font-size: 1.8rem;
+        }
+      }
+      
+      .search-box {
+        position: relative;
+      }
+      
+      .search-box input {
+        border-radius: 20px;
+        padding-left: 40px;
+        border: 1px solid #ddd;
+        width: 100%;
+      }
+      
+      .search-box i {
+        position: absolute;
+        left: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #999;
+        pointer-events: none;
+      }
+      
+      .btn-primary-custom {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+        color: white;
+        border-radius: 20px;
+        padding: 8px 20px;
+        font-weight: 500;
+        transition: all 0.3s;
+        white-space: nowrap;
+      }
+      
+      .btn-primary-custom:hover {
+        background-color: #5a00d6;
+        border-color: #5a00d6;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(105, 0, 255, 0.2);
+      }
+      
+      .dropdown-menu {
+        border-radius: 10px;
+        border: none;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        margin-top: 10px;
+      }
+      
+      .dropdown-item {
+        padding: 10px 20px;
+        transition: all 0.3s;
+      }
+      
+      .dropdown-item:hover {
+        background-color: rgba(105, 0, 255, 0.1);
+        color: var(--primary-color);
+      }
+      
+      .hero-section {
+        background: linear-gradient(135deg, rgba(105, 0, 255, 0.1) 0%, rgba(255, 255, 255, 1) 100%);
+        padding: 80px 0;
+        margin-top: 20px;
+        border-radius: 20px;
+      }
+      
+      .hero-title {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 20px;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.1rem;
+        color: #666;
+        margin-bottom: 30px;
+      }
+      
+      .hero-highlight {
+        color: var(--primary-color);
+      }
+      
+      .hero-content {
+        padding-right: 30px;
+      }
+      
+      @media (max-width: 768px) {
+        .hero-content {
+          padding-right: 0;
+          text-align: center;
+        }
+        
+        .d-flex.align-items-start {
+          justify-content: center;
+          text-align: left;
+        }
+
+        .limited-seats-section .row {
+          gap: 20px;
+        }
+        .limited-seats-section [class*="col-"] {
+          text-align: center;
+        }
+        .countdown-timer .d-flex {
+          justify-content: center;
+        }
+      }
+      
+      .stat-box {
+        transition: transform 0.3s;
+      }
+      
+      .stat-box:hover {
+        transform: translateY(-5px);
+      }
+      
+      .countdown-box {
+        min-width: 50px;
+      }
+
+      .footer {
+          background: linear-gradient(135deg, #1a0e2b 0%, #1a0e2b 100%);
+          position: relative;
+      }
+
+      .hover-purple:hover {
+          color: #6900FF !important;
+          transition: color 0.3s ease;
+      }
+
+      #backToTop {
+          background-color: #6900FF;
+          border: none;
+          opacity: 0.9;
+          transition: all 0.3s ease;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+      }
+
+      #backToTop:hover {
+          background-color: #5a00d6;
+          transform: translateY(-3px);
+          opacity: 1;
+      }
+
+      .social-links .btn-outline-light:hover {
+          background-color: #6900FF;
+          border-color: #6900FF;
+          color: white;
+      }
+
+      /* Testimonial Styles - Updated (without video icon) */
+      .testimonial-card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(105, 0, 255, 0.1);
+        transition: all 0.3s;
+        border: 1px solid rgba(105, 0, 255, 0.1);
+      }
+      
+      .testimonial-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(105, 0, 255, 0.2);
+        border-color: var(--primary-light);
+      }
+      
+      .testimonial-img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-bottom: 3px solid var(--primary-color);
+      }
+      
+      .testimonial-info {
+        padding: 20px;
+      }
+      
+      .student-name {
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 5px;
+        font-size: 1.2rem;
+      }
+      
+      .student-success {
+        color: var(--primary-color);
+        font-size: 0.95rem;
+        font-weight: 600;
+        margin-bottom: 10px;
+        display: inline-block;
+        background: var(--primary-light);
+        padding: 5px 15px;
+        border-radius: 20px;
+      }
+      
+      .student-review {
+        color: #666;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-top: 10px;
+        font-style: italic;
+        position: relative;
+        padding-left: 15px;
+        border-left: 3px solid var(--primary-light);
+      }
+
+      /* Gallery Styles - Enhanced with better popup */
+      .gallery-container {
+        padding: 20px 0;
+      }
+      
+      .gallery-item {
+        position: relative;
+        border-radius: 15px;
+        overflow: hidden;
+        cursor: pointer;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        transition: all 0.3s;
+        aspect-ratio: 4/3;
+      }
+      
+      .gallery-item:hover {
+        transform: scale(1.02);
+        box-shadow: 0 15px 30px rgba(105, 0, 255, 0.3);
+      }
+      
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s;
+      }
+      
+      .gallery-item:hover img {
+        transform: scale(1.1);
+      }
+      
+      .gallery-overlay {
+        position: absolute;
+        bottom: -100%;
+        left: 0;
+        right: 0;
+        background: linear-gradient(to top, rgba(105, 0, 255, 0.95), rgba(105, 0, 255, 0.7));
+        color: white;
+        padding: 20px;
+        transition: bottom 0.3s ease;
+        text-align: center;
+      }
+      
+      .gallery-item:hover .gallery-overlay {
+        bottom: 0;
+      }
+      
+      .gallery-overlay h5 {
+        margin-bottom: 5px;
+        font-weight: 700;
+        font-size: 1.1rem;
+      }
+      
+      .gallery-overlay p {
+        margin-bottom: 0;
+        font-size: 0.85rem;
+        opacity: 0.9;
+      }
+      
+      .gallery-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: var(--primary-color);
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        z-index: 2;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      }
+
+      /* Fixed Gallery Modal Styles */
+      .modal-content {
+        background: transparent;
+        border: none;
+      }
+      
+      .modal-body {
+        padding: 0;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .modal-body img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      }
+      
+      .modal-close-btn {
+        position: absolute;
+        top: -40px;
+        right: -40px;
+        background: white;
+        color: var(--primary-color);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        cursor: pointer;
+        transition: all 0.3s;
+        border: none;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        z-index: 1060;
+      }
+      
+      .modal-close-btn:hover {
+        background: var(--primary-color);
+        color: white;
+        transform: rotate(90deg);
+      }
+      
+      .modal-caption {
+        background: white;
+        color: #333;
+        padding: 15px 20px;
+        border-radius: 10px;
+        margin-top: 15px;
+        text-align: center;
+        width: 100%;
+      }
+      
+      .modal-caption h5 {
+        color: var(--primary-color);
+        font-weight: 700;
+        margin-bottom: 5px;
+      }
+      
+      .modal-caption p {
+        margin-bottom: 0;
+        color: #666;
+      }
+      
+      /* Modal backdrop */
+      .modal-backdrop {
+        background-color: rgba(0, 0, 0, 0.8);
+      }
+      
+      /* Mobile responsive for modal */
+      @media (max-width: 768px) {
+        .modal-close-btn {
+          top: -20px;
+          right: 0;
+        }
+        
+        .modal-dialog {
+          margin: 10px;
+        }
+      }
+
+      /* FAQ Styles */
+      .faq-section {
+        background: var(--primary-light);
+        border-radius: 20px;
+        padding: 40px;
+      }
+      
+      .accordion-item {
+        border: none;
+        margin-bottom: 15px;
+        border-radius: 10px !important;
+        overflow: hidden;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+      }
+      
+      .accordion-button {
+        font-family: 'Li Alinur Nakkhatra Unicode', sans-serif;
+        font-weight: 600;
+        color: #333;
+        padding: 20px;
+        background: white;
+      }
+      
+      .accordion-button:not(.collapsed) {
+        background: var(--primary-color);
+        color: white;
+      }
+      
+      .accordion-button:focus {
+        box-shadow: none;
+        border-color: transparent;
+      }
+      
+      .accordion-button::after {
+        background-size: 1rem;
+      }
+      
+      .accordion-button:not(.collapsed)::after {
+        filter: brightness(0) invert(1);
+      }
+      
+      .accordion-body {
+        padding: 20px;
+        color: #666;
+        line-height: 1.6;
+        background: white;
+      }
+
+      @media (max-width: 768px) {
+          .footer {
+              text-align: center;
+          }
+          
+          .social-links ul {
+              justify-content: center;
+          }
+          
+          .text-md-end {
+              text-align: center !important;
+              margin-top: 10px;
+          }
+          
+          .faq-section {
+            padding: 20px;
+          }
+          
+          .gallery-item {
+            aspect-ratio: 16/9;
+          }
+      }
+
+      @media (max-width: 992px) {
+        .container.mt-3 .row.align-items-center {
+          margin-top: 0 !important;
+        }
+        .container.mt-3 .col-lg-6.mt-4.mt-lg-0 {
+          margin-top: 2rem !important;
+        }
+        .container-fluid.mt-5.px-0 .limited-seats-section {
+          padding: 2rem 1rem !important;
+        }
+        .container-fluid.mt-5.px-0 .col-md-3,
+        .container-fluid.mt-5.px-0 .col-md-6 {
+          margin-bottom: 20px;
+        }
+        .container-fluid.mt-5.px-0 .col-md-3 img,
+        .container-fluid.mt-5.px-0 .col-md-6 img {
+          max-width: 100%;
+          height: auto;
+        }
+        .container-fluid.mt-5.px-0 img[style*="min-width: 300px"] {
+          min-width: auto !important;
+          width: 100%;
+          height: auto;
+        }
+      }
+      
+      @media (max-width: 767px) {
+        .limited-seats-section .row.align-items-center {
+          flex-direction: column;
+        }
+        .limited-seats-section .col-md-3, 
+        .limited-seats-section .col-md-6 {
+          width: 100%;
+          margin-bottom: 20px;
+        }
+      }
+      
+      @media (max-width: 576px) {
+        .hero-title {
+          font-size: 1.5rem;
+        }
+        .top-links a {
+          margin: 0 5px;
+          font-size: 12px;
+        }
+      }
+    </style>
+    
+    
+  </head>
+  <body>
+      <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K99PD24P"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="top-bar-content">
+          <div class="welcome-text">
+            <img src="https://elitepross.com/frontend/assets/imgs/Flag_of_Bangladesh.png" alt="BD Flag" style="height: 16px; width: auto;"/>  Welcome to <span style="text-transform: capitalize; color: #6900FF;">the best learning platform in Bangladesh!</span>
+          </div>
+          <div class="top-links">
+            <a href="#"><i class="fas fa-globe me-1" style="color: #6900FF;"></i> ENG</a>
+            <a href="#"> Become Campus Ambassador</a>
+            <a href="#" style="color: #6900FF;"> Become an Instructor</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top shadow-sm">
+      <div class="container">
+        <!-- Logo -->
+        <a class="nav-logo" href="/">
+          <img src="https://elitepross.com/frontend/assets/imgs/e-logo.png" style="height: 63px; width: 63px;" alt="ElitePros Logo" class="me-2">
+        </a>
+        
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <!-- Left Side Menus -->
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active text-white" href="/"> Home</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+                 Courses
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="https://elitepross.com/live-course">Live Course</a></li>
+                <li><a class="dropdown-item" href="https://elitepross.com/recorded-course">Recorded Course</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="https://elitepross.com/success-stories">Success Stories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="https://elitepross.com/subscriptions">Subscriptions</a>
+            </li>
+          </ul>
+          
+          <!-- Right Side Elements -->
+          <div class="right-side-wrapper">
+            <!-- Search Bar -->
+            <div class="search-box">
+              <i class="fas fa-search"></i>
+              <input type="text" class="form-control" placeholder="Search courses...">
+            </div>
+            
+            <!-- Signin/Signup Button -->
+            <div class="btn-group" style="border-radius: 20px !important;">
+              <button type="button" class="btn btn-primary-custom text-white">
+                Sign Up / Log In
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    
+    <!-- Main Content Section -->
+    <div class="container mt-5">
+      <div class="row justify-content-center align-items-center">
+        <!-- Left Side Content -->
+        <div class="col-lg-6 mb-5 mb-lg-0">
+          <div class="hero-content">
+            <span class="mb-3 d-inline-block" style="font-size: 1rem; padding: 10px 20px; font-family: Li Alinur Nakkhatra Unicode;">
+              ঘরে বসে গ্লোবাল বিজনেস শুরু করুন
+            </span>
+            
+            <h1 class="hero-title mb-4" style="font-size: 2rem; line-height: 1.2; font-family: Li Alinur Nakkhatra Unicode;">
+              মাস্টার দি আর্ট অফ<br>
+              <span class="hero-highlight">EBay Dropshipping!</span>
+            </h1>
+            
+            <p class="hero-subtitle mb-4" style="font-size: 1rem; color: #000; font-family: Li Alinur Nakkhatra Unicode;">
+              USA, UK, Canada ও Australia-তে সেল করুন—<br>
+              আমরা শেখাবো, আমরাই আপনার ব্যবসায়,
+              ৫ লক্ষ টাকা ইনভেস্ট করবো!
+            </p>
+            
+            <a href="https://elitepross.com/own/20/15000/checkout" target="_blank" class="btn btn-primary-custom btn-lg px-5 text-white" style="font-size: 1.2rem;">
+              এনরোল করুন
+            </a>
+          </div>
+        </div>
+        
+        <!-- Right Side Image -->
+        <div class="col-lg-6">
+          <div class="hero-image text-center">
+            <img src="https://elitepross.com/frontend/assets/imgs/hero-img.png" 
+                 alt="eBay Dropshipping Business" 
+                 class="img-fluid rounded">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Limited Seats Section (Desktop) -->
+    <div class="container-fluid mt-5 d-none d-md-block">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+          <div class="limited-seats-section p-4 rounded" style="background: linear-gradient(135deg, #2B0066 0%, #2B0066 100%); color: white;">
+            <div class="row align-items-center gy-3">
+              <!-- Left side: Text content -->
+              <div class="col-md-6">
+                <div>
+                  <h3 class="mb-3" style="font-family: Li Alinur Nakkhatra Unicode; font-weight: bold; font-size: 1.2rem; line-height: 1.3;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/money.png" height="20" width="20" style="vertical-align: middle;" alt="money"/>  আমাদের ৫ লক্ষ টাকার ফান্ডিং ব্যাচে আসন সংখ্যা অত্যন্ত সীমিত।
+                  </h3>
+                  
+                  <p class="mb-0" style="font-family: Li Alinur Nakkhatra Unicode; font-size: 1rem; line-height: 1.3;">
+                    এখনই আপনার সিট বুক করুন এবং নিজের গ্লোবাল ক্যারিয়ার শুরু করুন।
+                  </p>
+                </div>
+              </div>
+              
+              <!-- Middle: Countdown Timer -->
+              <div class="col-md-3">
+                <div class="d-flex justify-content-center">
+                  <div class="countdown-timer">
+                    <div class="d-flex justify-content-center gap-2">
+                      <div class="text-center">
+                        <div class="countdown-box bg-white text-dark rounded p-2 mb-1" style="min-width: 45px;">
+                          <span class="countdown-days fs-4 fw-bold">00</span>
+                        </div>
+                        <span class="countdown-label text-white-50" style="font-size: 0.7rem;">Days</span>
+                      </div>
+                      <div class="text-center">
+                        <div class="countdown-box bg-white text-dark rounded p-2 mb-1" style="min-width: 45px;">
+                          <span class="countdown-hours fs-4 fw-bold">00</span>
+                        </div>
+                        <span class="countdown-label text-white-50" style="font-size: 0.7rem;">Hours</span>
+                      </div>
+                      <div class="text-center">
+                        <div class="countdown-box bg-white text-dark rounded p-2 mb-1" style="min-width: 45px;">
+                          <span class="countdown-minutes fs-4 fw-bold">00</span>
+                        </div>
+                        <span class="countdown-label text-white-50" style="font-size: 0.7rem;">Min</span>
+                      </div>
+                      <div class="text-center">
+                        <div class="countdown-box bg-white text-dark rounded p-2 mb-1" style="min-width: 45px;">
+                          <span class="countdown-seconds fs-4 fw-bold">00</span>
+                        </div>
+                        <span class="countdown-label text-white-50" style="font-size: 0.7rem;">Sec</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Right side: Pricing -->
+              <div class="col-md-3">
+                <div class="text-center text-md-end">
+                  <div class="pricing-box">
+                    <div class="original-price text-white-50 mb-1" style="text-decoration: line-through; font-size: 1rem;">
+                      ৬০০০ টাকা
+                    </div>
+                    <div class="discounted-price">
+                      <span style="color: #fff; font-size: 1.5rem; font-weight: bold; text-shadow: 1px 1px 3px rgba(0,0,0,0.3);">২৯০০ টাকা</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why Masterclass Section -->
+    <div class="container mt-5">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <h2 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 800; color: #000; font-size: 2rem; margin-bottom: 20px; line-height: 1.3;">
+            কেন এই মাস্টারক্লাস <b style="color: #5a00d6;">আপনার জন্য সেরা সুযোগ?</b>
+          </h2>
+          
+          <p style="font-family: Li Alinur Nakkhatra Unicode; font-size: 1rem; color: #333; max-width: 900px; margin: 0 auto; line-height: 1.6;">
+            অনলাইন বিজনেসের দুনিয়ায় eBay Dropshipping হলো সবচেয়ে নিরাপদ এবং লাভজনক মডেল। আপনার নিজের কোনো প্রোডাক্ট স্টকে রাখার প্রয়োজন নেই। আমরা আপনাকে কেবল শেখাবো না, বরং আপনার ব্যবসার পার্টনার হবো।
+          </p>
+        </div>
+      </div>
+      
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="features-list">
+            <div class="d-flex align-items-start mb-4">
+              <div class="me-3 flex-shrink-0">
+                <div style="background-color: #B0EF8F; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/tick.png" height="12" width="12" alt="Tick Icon">
+                </div>
+              </div>
+              <div>
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: bold; margin-bottom: 0; font-size: 1rem;">
+                  <b style="color: #3a8a10;">হাতে কলমে শিক্ষা:</b> সরাসরি প্র্যাকটিক্যাল লাইভ ক্লাস।
+                </h5>
+              </div>
+            </div>
+            
+            <div class="d-flex align-items-start mb-4">
+              <div class="me-3 flex-shrink-0">
+                <div style="background-color: #B0EF8F; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/tick.png" height="12" width="12" alt="Tick Icon">
+                </div>
+              </div>
+              <div>
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: bold; margin-bottom: 0; font-size: 1rem;">
+                  <b style="color: #3a8a10;">৫ লক্ষ টাকার ফান্ডিং:</b> যারা ভালো সেল জেনারেট করবেন, তাদের বিজনেস বড় করতে আমরা ৫,০০,০০০ টাকা পর্যন্ত ইনভেস্টমেন্ট দেবো!
+                </h5>
+              </div>
+            </div>
+            
+            <div class="d-flex align-items-start mb-4">
+              <div class="me-3 flex-shrink-0">
+                <div style="background-color: #B0EF8F; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/tick.png" height="12" width="12" alt="Tick Icon">
+                </div>
+              </div>
+              <div>
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: bold; margin-bottom: 0; font-size: 1rem;">
+                  <b style="color: #3a8a10;">মাল্টি-স্কিল ট্রেনিং:</b> ড্রপশিপিংয়ের পাশাপাশি গ্রাফিক ডিজাইন এবং ফ্রিল্যান্সিং ইংলিশ।
+                </h5>
+              </div>
+            </div>
+            
+            <div class="d-flex align-items-start mb-4">
+              <div class="me-3 flex-shrink-0">
+                <div style="background-color: #B0EF8F; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/tick.png" height="12" width="12" alt="Tick Icon">
+                </div>
+              </div>
+              <div>
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: bold; margin-bottom: 0; font-size: 1rem;">
+                  <b style="color: #3a8a10;">ডাবল ইনকাম:</b> নিজের স্টোরের পাশাপাশি Fiverr ও Upwork-এ সার্ভিস দিয়ে ডলার আয়ের গাইডলাইন।
+                </h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6 mt-5 mt-lg-0">
+          <div class="position-relative">
+            <img src="https://elitepross.com/frontend/assets/imgs/image 11.png" alt="eBay Dropshipping Masterclass" class="img-fluid rounded w-100">
+            <div class="position-absolute top-50 start-50 translate-middle">
+              <!--<a href="#" class="text-decoration-none" onclick="alert('Video Player akan khulbe!'); return false;">-->
+              <!--  <div style="background-color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 20px rgba(0,0,0,0.2); cursor: pointer; transition: all 0.3s;" -->
+              <!--       onmouseover="this.style.transform='scale(1.1)'; this.style.backgroundColor='#6900FF'; this.querySelector('i').style.color='white';" -->
+              <!--       onmouseout="this.style.transform='scale(1)'; this.style.backgroundColor='white'; this.querySelector('i').style.color='#6900FF';">-->
+              <!--    <i class="fas fa-play" style="color: #6900FF; font-size: 1.8rem; margin-left: 5px; transition: all 0.3s;"></i>-->
+              <!--  </div>-->
+              <!--</a>-->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Demo Class Section -->
+    <div class="container mt-5">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <h2 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 800; color: #000; font-size: 2rem; margin-bottom: 20px; line-height: 1.3;">
+            শুরু করার আগে দেখে নিন <b style="color: #5a00d6;">আমাদের ডেমো ক্লাস</b>
+          </h2>
+          <p style="font-family: Li Alinur Nakkhatra Unicode; font-size: 1rem; color: #333; max-width: 900px; margin: 0 auto; line-height: 1.6;">
+            সিদ্ধান্ত নেওয়ার আগে আমাদের ক্লাস কোয়ালিটি এবং শেখানোর ধরন দেখে নিন:
+          </p>
+        </div>
+      </div>
+    
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <div class="position-relative d-inline-block w-100">
+            <img src="https://elitepross.com/frontend/assets/imgs/person.png" alt="eBay Dropshipping Masterclass" class="img-fluid rounded w-100">
+            <img src="https://elitepross.com/frontend/assets/imgs/Frame.png" style="position: absolute; top: -10px; right: -10px; max-width: 80px; z-index: 2;" />
+          </div>
+        </div>
+    
+        <div class="col-lg-6">
+          <div class="features-list" style="border: 1px solid gainsboro; padding: 20px; border-radius: 5px;">
+            
+            <!-- মডিউল ১ - ভিডিও ১ (eBay পরিচিতি) -->
+            <div class="d-flex align-items-start mb-4">
+              <div class="me-3 flex-shrink-0">
+                <img src="https://elitepross.com/frontend/assets/imgs/person-1.jpeg" height="50" width="50" alt="thumb Icon" style="border-radius: 3px;">
+              </div>
+              <div style="position: relative; width: 100%;">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 01</span>
+                  <p style="margin-top: 5px; margin-bottom: 0; font-size:0.95rem;">eBay ও ড্রপশিপিং পরিচিতি</p>
+                </h5>
+                <!-- প্লে বাটন ১: ভিডিও ১ ওপেন করবে -->
+                <div onclick="openVideoPopup('video1')" style="background-color: #6900FF; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 10px rgba(0,0,0,0.2); cursor: pointer; transition: all 0.3s; position: absolute; top: 0; right: 0;" 
+                    onmouseover="this.style.transform='scale(1.1)';" 
+                    onmouseout="this.style.transform='scale(1)';">
+                  <i class="fas fa-play" style="color: #fff; font-size: 1rem; margin-left: 3px;"></i>
+                </div>
+              </div>
+            </div>
+    
+            <!-- মডিউল ২ - ভিডিও ২ (Amazon product research) -->
+            <div class="d-flex align-items-start mb-4">
+              <div class="me-3 flex-shrink-0">
+                <img src="https://elitepross.com/frontend/assets/imgs/person-2.jpeg" height="50" width="50" alt="thumb Icon" style="border-radius: 3px;">
+              </div>
+              <div style="position: relative; width: 100%;">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 02</span>
+                  <p style="margin-top: 5px; margin-bottom: 0; font-size:0.95rem;">Amazon দিয়ে Winning Product খোঁজা</p>
+                </h5>
+                <!-- প্লে বাটন ২: ভিডিও ২ ওপেন করবে -->
+                <div onclick="openVideoPopup('video2')" style="background-color: #6900FF; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 10px rgba(0,0,0,0.2); cursor: pointer; transition: all 0.3s; position: absolute; top: 0; right: 0;" 
+                    onmouseover="this.style.transform='scale(1.1)';" 
+                    onmouseout="this.style.transform='scale(1)';">
+                  <i class="fas fa-play" style="color: #fff; font-size: 1rem; margin-left: 3px;"></i>
+                </div>
+              </div>
+            </div>
+    
+            <!-- মডিউল ৩ - ভিডিও ৩ (Manual eBay Listing) -->
+            <div class="d-flex align-items-start mb-4">
+              <div class="me-3 flex-shrink-0">
+                <img src="https://elitepross.com/frontend/assets/imgs/person-3.jpeg" height="50" width="50" alt="thumb Icon" style="border-radius: 3px;">
+              </div>
+              <div style="position: relative; width: 100%;">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 03</span>
+                  <p style="margin-top: 5px; margin-bottom: 0; font-size:0.95rem;">Manual eBay Listing (স্টেপ বাই স্টেপ)</p>
+                </h5>
+                <!-- প্লে বাটন ৩: ভিডিও ৩ ওপেন করবে -->
+                <div onclick="openVideoPopup('video3')" style="background-color: #6900FF; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 10px rgba(0,0,0,0.2); cursor: pointer; transition: all 0.3s; position: absolute; top: 0; right: 0;" 
+                    onmouseover="this.style.transform='scale(1.1)';" 
+                    onmouseout="this.style.transform='scale(1)';">
+                  <i class="fas fa-play" style="color: #fff; font-size: 1rem; margin-left: 3px;"></i>
+                </div>
+              </div>
+            </div>
+    
+            <!-- মডিউল ৪ (ভিডিও ছাড়া) - আপনার মত থাকবে -->
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- পপআপ ওভারলে (সবার জন্য একটি, ভিডিও URL ডায়নামিক পরিবর্তন হবে) -->
+    <div id="videoPopup" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.8); z-index: 9999; justify-content: center; align-items: center;" onclick="closeVideoPopup(event)">
+      <div style="position: relative; width: 90%; max-width: 800px; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+        <div onclick="closeVideoPopup(event)" style="position: absolute; top: 10px; right: 15px; color: white; font-size: 30px; cursor: pointer; z-index: 10; width: 40px; height: 40px; background: rgba(0,0,0,0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center;" onmouseover="this.style.background='rgba(255,0,0,0.7)'" onmouseout="this.style.background='rgba(0,0,0,0.5)'">
+          <i class="fas fa-times"></i>
+        </div>
+        <iframe id="videoFrame" width="100%" height="450" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="display: block;"></iframe>
+      </div>
+    </div>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+    
+    <!-- আপডেটেড স্ক্রিপ্ট: ৩টি ভিডিওর জন্য আলাদা লিংক -->
+    <script>
+      // ভিডিওর লিংকগুলো JavaScript অবজেক্টে সংরক্ষণ করা হলো
+      const videoLinks = {
+        video1: 'https://www.youtube.com/embed/EQm-bhBLWtk?autoplay=1',
+        video2: 'https://www.youtube.com/embed/bp0CnrCe5aw?autoplay=1',
+        video3: 'https://www.youtube.com/embed/Zn2kFYv_0Aw?autoplay=1'
+      };
+    
+      // পপআপ খোলার ফাংশন (কোন ভিডিও খুলবে, সেটা প্যারামিটার হিসেবে নিচ্ছে)
+      function openVideoPopup(videoId) {
+        const popup = document.getElementById('videoPopup');
+        const videoFrame = document.getElementById('videoFrame');
+        
+        // প্যারামিটার অনুযায়ী সঠিক ভিডিওর লিংক সেট করা হচ্ছে
+        if (videoLinks[videoId]) {
+          videoFrame.src = videoLinks[videoId];
+        } else {
+          console.error('ভিডিও আইডি সঠিক নয়');
+          return;
+        }
+        
+        popup.style.display = 'flex';
+        document.body.style.overflow = 'hidden'; // স্ক্রোল বন্ধ
+      }
+    
+      // পপআপ বন্ধ করার ফাংশন (আগের মতই)
+      function closeVideoPopup(event) {
+        if (event.target.id === 'videoPopup' || event.target.closest('.fa-times') || event.target.closest('div[onclick*="closeVideoPopup"]')) {
+          const popup = document.getElementById('videoPopup');
+          const videoFrame = document.getElementById('videoFrame');
+          
+          videoFrame.src = ''; // ভিডিও স্টপ
+          popup.style.display = 'none';
+          document.body.style.overflow = 'auto'; // স্ক্রোল চালু
+        }
+      }
+    
+      // Escape বাটনে ক্লিক করলে পপআপ বন্ধ
+      document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+          const popup = document.getElementById('videoPopup');
+          if (popup.style.display === 'flex') {
+            const videoFrame = document.getElementById('videoFrame');
+            videoFrame.src = '';
+            popup.style.display = 'none';
+            document.body.style.overflow = 'auto';
+          }
+        }
+      });
+    </script>
+
+    <!-- Syllabus Section with NEW TEXT ABOVE -->
+    <div class="container mt-5">
+      <!-- New text added above the syllabus section -->
+      
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <h2 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 800; color: #000; font-size: 2rem; margin-bottom: 20px; line-height: 1.3;">
+            কোর্সের পূর্ণাঙ্গ সিলেবাস <b style="color: #5a00d6;">(২০টি প্রিমিয়াম মডিউল)</b>
+          </h2>
+          
+          <p style="font-family: Li Alinur Nakkhatra Unicode; font-size: 1rem; color: #333; max-width: 900px; margin: 0 auto; line-height: 1.6;">
+            আমাদের কোর্সের পূর্ণাঙ্গ সিলেবাস দেখুন আর কি কি শেখানো হবে তা জানুন
+          </p>
+        </div>
+      </div>
+      
+      <div class="row g-3 mb-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 01</span>
+                  <p style="margin-top: 10px; margin-bottom: 0;">eBay ও ড্রপশিপিং পরিচিতি</p>
+                </h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 02</span>
+                  <p style="margin-top: 10px; margin-bottom: 0;">একাউন্ট সেটআপ ও ভারিফিকেশন</p>
+                </h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 03</span>
+                  <p style="margin-top: 10px; margin-bottom: 0;">প্রোডাক্ট রিসার্চ ও সাপ্লায়ার সিলেকশন</p>
+                </h5>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-3 mb-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 04</span>
+                  <p style="margin-top: 10px; margin-bottom: 0;">লিস্টিং অপটিমাইজেশন ও সেলস</p>
+                </h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 05</span>
+                  <p style="margin-top: 10px; margin-bottom: 0;">কাস্টমার সার্ভিস ও অর্ডার ম্যানেজমেন্ট</p>
+                </h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h5 style="font-family: Li Alinur Nakkhatra Unicode; margin-bottom: 5px; font-size: 1rem;">
+                  <span style="color: #6900FF; background: #F0E6FF; padding: 5px 10px; border-radius: 20px; display: inline-block; font-size: 0.8rem; font-weight: 600;">Module 06</span>
+                  <p style="margin-top: 10px; margin-bottom: 0;">বিজনেস স্কেলিং ও অ্যাডভান্সড টেকনিক</p>
+                </h5>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-12 text-center">
+          <a href="https://elitepross.com/course-details/20/ebay-dropshipping-mastery-start-scale-without-inventory" class="btn btn-primary-custom px-5 py-2" style="font-size: 1.1rem; border-radius: 30px;">
+            আরো দেখুন
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Funding Support Section -->
+    <div class="container-fluid mt-5 px-0">
+      <div class="row g-0">
+        <div class="col-12">
+          <div class="limited-seats-section p-5" style="background: linear-gradient(135deg, #2B0066 0%, #2B0066 100%); color: white;">
+            <div class="container">
+              <div class="row align-items-center gy-4">
+                <div class="col-md-3 text-center">
+                  <img src="https://elitepross.com/frontend/assets/imgs/box-1.png" alt="Funding Success" class="img-fluid rounded-3" style="max-width: 100%;">
+                </div>
+                
+                <div class="col-md-6 text-center">
+                  <img src="https://elitepross.com/frontend/assets/imgs/laptop-money.png" alt="5 Lakh Funding" class="img-fluid rounded-circle mb-3" style="max-width: 200px;">
+                  <h3 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: bold; font-size: 1.5rem;">
+                    <b style="color: #ac7fec;">৫ লক্ষ টাকার</b> ফান্ডিং সাপোর্ট!
+                  </h3>
+                  <p style="font-family: Li Alinur Nakkhatra Unicode; font-size: 0.9rem; line-height: 1.6; margin-top: 15px;">
+                    আমাদের লক্ষ্য, যে সকল স্টুডেন্ট আমাদের মেথড ফলো করে নিয়মিত সেল নিয়ে আসতে পারবেন, 
+                    তাদের বিজনেসকে বিশাল আকারে বড় করতে আমরা ৫,০০,০০০ টাকা
+                    পর্যন্ত সরাসরি ফান্ডিং প্রদান করবো।
+                  </p>
+                </div>
+                
+                <div class="col-md-3 text-center">
+                  <img src="https://elitepross.com/frontend/assets/imgs/box-2.png" alt="Business Growth" class="img-fluid rounded-3" style="max-width: 100%;">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Special Offer Section -->
+    <div class="container mt-5">
+      <div class="row justify-content-start mb-4">
+        <div class="col-lg-8">
+          <h2 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 800; font-size: 2rem; margin-bottom: 10px; line-height: 1.2;">
+            <b style="color: #5a00d6;">স্পেশাল অফার!</b>
+          </h2>
+          <p style="font-family: Li Alinur Nakkhatra Unicode; font-size: 1.1rem; color: #333; margin: 0;">
+            আজই এনরোল করলে যা যা পাচ্ছেন!
+          </p>
+        </div>
+      </div>
+      
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="features-list">
+            <div class="d-flex align-items-start mb-3">
+              <div class="me-2 flex-shrink-0">
+                <div style="background-color: #B0EF8F; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/tick.png" height="12" width="12" alt="Tick Icon">
+                </div>
+              </div>
+              <h5 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 500; margin-bottom: 0; font-size: 0.95rem; color: #333;">
+                স্পেশাল বোনাস: সম্পূর্ণ কোর্সের প্রি-রেকর্ডেড ভিডিও ব্যাকআপ
+              </h5>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <div class="me-2 flex-shrink-0">
+                <div style="background-color: #B0EF8F; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/tick.png" height="12" width="12" alt="Tick Icon">
+                </div>
+              </div>
+              <h5 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 500; margin-bottom: 0; font-size: 0.95rem; color: #333;">
+                প্রিমিয়াম টুলস: ১ মাসের জন্য প্রোডাক্ট রিসার্চ টুলস ফ্রি
+              </h5>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <div class="me-2 flex-shrink-0">
+                <div style="background-color: #B0EF8F; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/tick.png" height="12" width="12" alt="Tick Icon">
+                </div>
+              </div>
+              <h5 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 500; margin-bottom: 0; font-size: 0.95rem; color: #333;">
+                সিক্রেট সাপ্লায়ার লিস্ট: ৫০০+ ভেরিফাইড ইন্টারন্যাশনাল সাপ্লায়ার
+              </h5>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <div class="me-2 flex-shrink-0">
+                <div style="background-color: #B0EF8F; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                  <img src="https://elitepross.com/frontend/assets/imgs/tick.png" height="12" width="12" alt="Tick Icon">
+                </div>
+              </div>
+              <h5 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 500; margin-bottom: 0; font-size: 0.95rem; color: #333;">
+                ডিজাইন টেম্পলেট: Ebay লিস্টিংয়ের জন্য রেডিমেড গ্রাফিক টেম্পলেট
+              </h5>
+            </div>
+          </div>
+          <div class="mt-3">
+            <a href="https://elitepross.com/own/20/15000/checkout" class="btn btn-primary-custom" style="font-size: 1rem; border-radius: 30px;">
+              এনরোল করুন
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-lg-6 mt-4 mt-lg-0">
+          <div class="position-relative text-center">
+            <img src="https://elitepross.com/frontend/assets/imgs/announce.png" alt="Special Offer" class="img-fluid" style="max-height: 200px;">
+          </div>
+        </div>
+      </div>
+      <div class="col-12 text-center mt-3">
+        <img src="https://elitepross.com/frontend/assets/imgs/Frame-1.png" class="img-fluid" />
+      </div>
+    </div>
+
+    <!-- Video Testimonial Section (without video icons) -->
+    <div class="container mt-5">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <h2 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 800; color: #000; font-size: 2rem; margin-bottom: 20px; line-height: 1.3;">
+            আমাদের সফল <b style="color: #5a00d6;">স্টুডেন্টদের মতামত</b>
+          </h2>
+          
+          <p style="font-family: Li Alinur Nakkhatra Unicode; font-size: 1rem; color: #333; max-width: 900px; margin: 0 auto; line-height: 1.6;">
+            দেখুন কিভাবে আমাদের স্টুডেন্টরা eBay Dropshipping শিখে নিজেদের ক্যারিয়ার গড়েছেন
+          </p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+          <!-- Testimonial 1 - $300 Profit Live Proof Video -->
+          <div class="col-lg-4 col-md-6">
+            <div class="testimonial-card">
+              <!--<img src="https://elitepross.com/frontend/assets/imgs/person.png" alt="রাকিব হাসান" class="testimonial-img">-->
+              
+              <!-- Video Section (instead of testimonial-info) -->
+              <div style="margin-top: 15px; width: 100%;">
+                <div style="width: 100%; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                  <iframe 
+                    width="100%" 
+                    height="200" 
+                    src="https://www.youtube.com/embed/rF9zWRiAO14" 
+                    title="Freelancing + eBay Dropshipping | $300 Profit Live Store Proof" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                  </iframe>
+                </div>
+                <p style="margin-top: 10px; margin-bottom: 0; font-size: 0.9rem; color: #666; text-align: center;">
+                  <i class="fas fa-play" style="color: #6900FF; margin-right: 5px;"></i> 
+                  ক্লিক করে ভিডিও দেখুন
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 2 - Nipun Mitra Story Video (Short) -->
+          <div class="col-lg-4 col-md-6">
+            <div class="testimonial-card">
+              <!--<img src="https://elitepross.com/frontend/assets/imgs/person.png" alt="নাজমা আক্তার" class="testimonial-img">-->
+              
+              <!-- Video Section (instead of testimonial-info) -->
+              <div style="margin-top: 15px; width: 100%;">
+                <div style="width: 100%; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                  <iframe 
+                    width="100%" 
+                    height="200" 
+                    src="https://www.youtube.com/embed/IFu94vOlars" 
+                    title="Web Developer থেকে eBay Dropshipping | Job এর পাশাপাশি Extra Income | Nipun Mitra Story" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                  </iframe>
+                </div>
+                <p style="margin-top: 10px; margin-bottom: 0; font-size: 0.9rem; color: #666; text-align: center;">
+                  <i class="fas fa-play" style="color: #6900FF; margin-right: 5px;"></i> 
+                  ক্লিক করে ভিডিও দেখুন
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 3 - Palash Hawladar Review Video (Short) -->
+          <div class="col-lg-4 col-md-6">
+            <div class="testimonial-card">
+              <!--<img src="https://elitepross.com/frontend/assets/imgs/person.png" alt="সাইফুল ইসলাম" class="testimonial-img">-->
+              
+              <!-- Video Section (instead of testimonial-info) -->
+              <div style="margin-top: 15px; width: 100%;">
+                <div style="width: 100%; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                  <iframe 
+                    width="100%" 
+                    height="200" 
+                    src="https://www.youtube.com/embed/lbC-HgWtICY" 
+                    title="eBay Dropshipping শুরু করার অভিজ্ঞতা | Palash Hawladar | Real Student Review" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                  </iframe>
+                </div>
+                <p style="margin-top: 10px; margin-bottom: 0; font-size: 0.9rem; color: #666; text-align: center;">
+                  <i class="fas fa-play" style="color: #6900FF; margin-right: 5px;"></i> 
+                  ক্লিক করে ভিডিও দেখুন
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+
+    <!-- Enhanced Gallery Section with Fixed Popup Modal -->
+    <div class="container mt-5">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <h2 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 800; color: #000; font-size: 2rem; margin-bottom: 20px; line-height: 1.3;">
+            আমাদের <b style="color: #5a00d6;">সাকসেস গ্যালারী</b>
+          </h2>
+          
+          <p style="font-family: Li Alinur Nakkhatra Unicode; font-size: 1rem; color: #333; max-width: 900px; margin: 0 auto; line-height: 1.6;">
+            শিক্ষার্থীদের কাছ থেকে আমাদের কোর্সের পূর্ণাঙ্গ সিলেবাস দেখুন আর কি কি শেখানো হবে তা জানুন
+          </p>
+        </div>
+      </div>
+      
+      <div class="row g-4 gallery-container">
+        <!-- Gallery Item 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="gallery-item">
+            
+            <img src="https://elitepross.com/frontend/assets/images/ep-1.jpeg" alt="Classroom Session">
+            
+          </div>
+        </div>
+        
+        <!-- Gallery Item 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="gallery-item">
+            
+            <img src="https://elitepross.com/frontend/assets/images/ep-2.jpeg" alt="Workshop">
+            
+          </div>
+        </div>
+        
+        <!-- Gallery Item 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="gallery-item">
+            
+            <img src="https://elitepross.com/frontend/assets/images/ep-3.jpeg" alt="Success Meet">
+            
+          </div>
+        </div>
+        
+        <!-- Gallery Item 4 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="gallery-item">
+            
+            <img src="https://elitepross.com/frontend/assets/images/ep-4.jpeg" alt="Award Ceremony">
+            
+          </div>
+        </div>
+        
+        <!-- Gallery Item 5 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="gallery-item">
+            
+            <img src="https://elitepross.com/frontend/assets/images/ep-5.jpeg" alt="Networking Event">
+            
+          </div>
+        </div>
+        
+        <!-- Gallery Item 6 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="gallery-item">
+            
+            <img src="https://elitepross.com/frontend/assets/images/ep-6.jpeg" alt="Special Announcement">
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fixed Gallery Modal -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content" style="background: transparent; border: none;">
+          <div class="modal-body" style="padding: 0; position: relative;">
+            <button type="button" class="btn-close-modal" data-bs-dismiss="modal" aria-label="Close" style="position: absolute; top: -40px; right: -40px; background: white; color: var(--primary-color); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; cursor: pointer; border: none; box-shadow: 0 5px 15px rgba(0,0,0,0.2); z-index: 1060;">
+              <i class="fas fa-times"></i>
+            </button>
+            <img src="" id="modalImage" alt="Gallery Image" style="width: 100%; border-radius: 10px; box-shadow: 0 20px 40px rgba(0,0,0,0.4);">
+            <div style="background: white; color: #333; padding: 15px 20px; border-radius: 10px; margin-top: 15px; text-align: center; width: 100%;">
+              <h5 id="modalTitle" style="color: var(--primary-color); font-weight: 700; margin-bottom: 5px;"></h5>
+              <p id="modalDescription" style="margin-bottom: 0; color: #666;"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="container mt-5">
+      <div class="faq-section">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-8 text-center">
+            <h2 style="font-family: Li Alinur Nakkhatra Unicode; font-weight: 800; color: #000; font-size: 2rem; margin-bottom: 20px; line-height: 1.3;">
+              প্রায়শই জিজ্ঞাসিত <b style="color: #5a00d6;">প্রশ্ন</b>
+            </h2>
+            
+            <p style="font-family: Li Alinur Nakkhatra Unicode; font-size: 1rem; color: #333; max-width: 900px; margin: 0 auto; line-height: 1.6;">
+              আপনার মনে প্রশ্ন থাকলে নিচের উত্তরগুলো দেখুন। না পেলে আমাদের সাথে যোগাযোগ করুন।
+            </p>
+          </div>
+        </div>
+        
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="accordion" id="faqAccordion">
+              <!-- FAQ 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    eBay Dropshipping শিখতে কি আগে থেকে কোন অভিজ্ঞতা লাগবে?
+                  </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    না, কোনো পূর্ব অভিজ্ঞতা লাগবে না। আমাদের কোর্সটি শুরু থেকে শেষ পর্যন্ত এমনভাবে ডিজাইন করা হয়েছে যে, আপনি কম্পিউটারের বেসিক জ্ঞান থাকলেই সম্পূর্ণ কোর্সটি করতে পারবেন। আমরা আপনাকে একদম শূন্য থেকে শুরু করে পেশাদার পর্যায়ে নিয়ে যাব।
+                  </div>
+                </div>
+              </div>
+              
+              <!-- FAQ 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    কোর্স ফি কত এবং কিভাবে পেমেন্ট করতে পারি?
+                  </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    কোর্সের রেগুলার ফি ৬০০০ টাকা। কিন্তু স্পেশাল অফারে আপনি মাত্র ২৯০০ টাকায় এনরোল করতে পারবেন। আপনি বিকাশ, নগদ, রকেট, বা ব্যাংক ট্রান্সফারের মাধ্যমে পেমেন্ট করতে পারেন। আমাদের সাপোর্ট টিম পেমেন্টে আপনাকে গাইড করবে।
+                  </div>
+                </div>
+              </div>
+              
+              <!-- FAQ 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                    ৫ লক্ষ টাকার ফান্ডিং কিভাবে পাওয়া যাবে?
+                  </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    যেসব স্টুডেন্ট আমাদের কোর্সের মেথড ফলো করে নিয়মিত সেল জেনারেট করবেন, তাদের ব্যবসা সম্প্রসারণের জন্য আমরা ৫,০০,০০০ টাকা পর্যন্ত ইনভেস্টমেন্ট প্রদান করবো। ফান্ডিং পাওয়ার জন্য আপনাকে নির্দিষ্ট কিছু শর্ত পূরণ করতে হবে যা কোর্সের মডিউলে বিস্তারিত আলোচনা করা হবে।
+                  </div>
+                </div>
+              </div>
+              
+              <!-- FAQ 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                    কোর্সের মেয়াদ কতদিন? লাইফটাইম এক্সেস পাবো কি?
+                  </button>
+                </h2>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    হ্যাঁ, আপনি কোর্সের সকল ভিডিও এবং রিসোর্স লাইফটাইম এক্সেস পাবেন। লাইভ ক্লাসগুলো রেকর্ড করা হয় এবং সেগুলো আপনার ড্যাশবোর্ডে সংরক্ষিত থাকে। আপনি যখন ইচ্ছা তখনই রিভিশন দিতে পারবেন।
+                  </div>
+                </div>
+              </div>
+              
+              <!-- FAQ 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                    কোর্স শেষে সার্টিফিকেট পাবো কি?
+                  </button>
+                </h2>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    অবশ্যই! কোর্স সফলভাবে সমাপ্ত করার পর আপনি একটি সার্টিফিকেট পাবেন যা আপনার লিংকডইন প্রোফাইল এবং রিজিউমে যোগ করতে পারবেন। এই সার্টিফিকেট আপনার স্কিলকে প্রমাণিত করবে এবং ক্যারিয়ারে এগিয়ে যেতে সাহায্য করবে।
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white pt-5 pb-4 position-relative mt-5">
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary position-fixed bottom-0 end-0 m-4 rounded-circle" style="width: 50px; height: 50px; z-index: 1000; display: none;">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div class="container">
+        <!-- Main Footer Content -->
+        <div class="row gy-4 gy-xl-0">
+            <!-- About Section -->
+            <div class="col-xl-3 col-lg-5 col-md-6 col-sm-12">
+                <div class="logo-name d-flex align-items-center mb-3">
+                    <img src="https://elitepross.com/frontend/assets/imgs/e-logo.png" alt="Logo" class="me-2" style="height: 40px; width: auto;" />
+                    <span class="fw-bold fs-4" style="color: #fff;">Elitepross</span>
+                </div>
+                <p class="text-white-50 small lh-base">Elitepross - Best Learning Platform in Bangladesh</p>
+                
+                <!-- Social Links -->
+                <div class="social-links mt-4">
+                    <ul class="list-inline">
+                        <li class="list-inline-item me-2">
+                            <a href="#" target="_blank" class="btn btn-primary-custom btn-sm rounded-circle" style="width: 36px; height: 36px; line-height: 36px; padding: 0;">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item me-2">
+                            <a href="#" target="_blank" class="btn btn-primary-custom btn-sm rounded-circle" style="width: 36px; height: 36px; line-height: 36px; padding: 0;">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item me-2">
+                            <a href="#" target="_blank" class="btn btn-primary-custom btn-sm rounded-circle" style="width: 36px; height: 36px; line-height: 36px; padding: 0;">
+                                <i class="fa-brands fa-twitter-square"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#" target="_blank" class="btn btn-primary-custom btn-sm rounded-circle" style="width: 36px; height: 36px; line-height: 36px; padding: 0;">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Courses Links -->
+            <div class="col-xl-3 col-lg-7 col-md-6 col-sm-6">
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">All Courses</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Youtube Crush Course</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Facebook Crush Course</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Google Crush Course</a></li>
+                </ul>
+            </div>
+
+            <!-- Company Links -->
+            <div class="col-xl-3 col-lg-5 col-md-6 col-sm-6">
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">About Us</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Contact Us</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Case Studies</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Get a quote</a></li>
+                </ul>
+            </div>
+
+            <!-- Legal Links -->
+            <div class="col-xl-3 col-lg-7 col-md-6 col-sm-6">
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Terms & Condition</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Privacy Policy</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-purple">Refund Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-12 col-sm-12 mb-3 mb-md-0 text-center text-md-start">
+            <img src="https://elitepross.com/frontend/assets/imgs/ssl.png" alt="Payment Brands" class="img-fluid">
+        </div>
+
+        <!-- Bottom Bar with Payment and License -->
+        <div class="row mt-5 pt-4 border-top border-secondary">
+            <div class="col-md-8 col-sm-12 mb-3 mb-md-0"></div>
+            <div class="col-md-4 col-sm-12">
+                <p class="text-md-end text-white-50 small mb-0">
+                    <i class="fa-regular fa-building me-1"></i> Trade Licence: Moghi UP- 41/2024-2025
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Mobile Sticky Enroll Button (Countdown excluded) -->
+<style>
+   .mobile-sticky-enroll {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(135deg, #2B0066 0%, #1a003d 100%);
+    color: white;
+    padding: 12px 0;
+    box-shadow: 0 -5px 20px rgba(105, 0, 255, 0.4);
+    z-index: 9999;
+    border-top: 2px solid #8a4fff;
+    display: none;
+  }
+  
+  @media (max-width: 768px) {
+    .mobile-sticky-enroll {
+      display: block;
+    }
+    body {
+      padding-bottom: 90px;
+    }
+  }
+  
+  .left-hero-text {
+    flex: 1;
+    padding-right: 12px;
+  }
+  
+  .left-hero-text div:first-child {
+    font-family: 'Li Alinur Nakkhatra Unicode', sans-serif;
+    font-size: 0.7rem;
+    color: #B0EF8F;
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+  
+  .left-hero-text div:last-child {
+    font-family: 'Li Alinur Nakkhatra Unicode', sans-serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: white;
+    line-height: 1.2;
+  }
+  
+  .right-price-button {
+    flex-shrink: 0;
+    text-align: right;
+    min-width: 140px;
+  }
+  
+  .price-wrapper {
+    margin-bottom: 5px;
+    white-space: nowrap;
+  }
+  
+  .original-price {
+    font-size: 0.8rem;
+    text-decoration: line-through;
+    color: rgba(255,255,255,0.6);
+    margin-right: 6px;
+  }
+  
+  .discounted-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+  }
+  
+  .enroll-button {
+    background-color: #6900FF;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: inline-block;
+    border: 1px solid #8a4fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: all 0.3s;
+    white-space: nowrap;
+    width: 100%;
+    text-align: center;
+    letter-spacing: 0.3px;
+  }
+  
+  .enroll-button:hover {
+    background-color: #7a2eff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(105, 0, 255, 0.5);
+  }
+  
+  @media (max-width: 480px) {
+    .left-hero-text div:first-child {
+      font-size: 0.65rem;
+    }
+    .left-hero-text div:last-child {
+      font-size: 0.8rem;
+    }
+    .right-price-button {
+      min-width: 130px;
+    }
+    .original-price {
+      font-size: 0.7rem;
+    }
+    .discounted-price {
+      font-size: 1rem;
+    }
+    .enroll-button {
+      padding: 6px 12px;
+      font-size: 0.85rem;
+    }
+  }
+  
+  @media (max-width: 360px) {
+    .mobile-sticky-enroll .d-flex {
+      flex-direction: column;
+      gap: 8px;
+    }
+    .left-hero-text {
+      text-align: center;
+      padding-right: 0;
+    }
+    .right-price-button {
+      text-align: center;
+      width: 100%;
+    }
+    .enroll-button {
+      width: 100%;
+    }
+  }
+</style>
+
+<div class="mobile-sticky-enroll">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between">
+      <!-- Left side: Hero text -->
+      <div class="left-hero-text">
+        <div style="font-family: 'Li Alinur Nakkhatra Unicode', sans-serif; font-size: 1rem; color: #fff; line-height: 1.2; margin-bottom: 2px;">
+          ঘরে বসে গ্লোবাল বিজনেস শুরু করুন
+        </div>
+        <div style="font-family: 'Li Alinur Nakkhatra Unicode', sans-serif; font-size: 1.5rem; font-weight: bold; color: white; line-height: 1.2;">
+          মাস্টার দি আর্ট অফ<br><span style="color:#6900FF;">EBay Dropshipping</span>!
+        </div>
+      </div>
+      
+      <!-- Right side: Price and Button -->
+      <div class="right-price-button">
+        <div class="price-wrapper">
+          <span class="original-price">৬০০০ টাকা</span>
+          <span class="discounted-price">২৯০০ টাকা</span>
+        </div>
+        <a href="https://elitepross.com/own/20/15000/checkout" 
+           class="enroll-button">
+          এনরোল করুন
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+
+<script>
+// Back to Top Button Functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const backToTopButton = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 300) {
+            backToTopButton.style.display = 'flex';
+        } else {
+            backToTopButton.style.display = 'none';
+        }
+    });
+    
+    backToTopButton.addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+});
+
+// Search functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const searchInput = document.querySelector('.search-box input');
+    const searchIcon = document.querySelector('.search-box i');
+    
+    if (searchIcon) {
+        searchIcon.addEventListener('click', function() {
+            if(searchInput.value.trim() !== '') {
+                alert('Searching for: ' + searchInput.value);
+            }
+        });
+    }
+    
+    if (searchInput) {
+        searchInput.addEventListener('keypress', function(e) {
+            if(e.key === 'Enter' && searchInput.value.trim() !== '') {
+                alert('Searching for: ' + searchInput.value);
+            }
+        });
+    }
+});
+
+// Countdown Timer Functionality
+function startCountdown() {
+    const targetDate = new Date();
+    targetDate.setDate(targetDate.getDate() + 3);
+    targetDate.setHours(23, 59, 59, 999);
+
+    function updateTimer() {
+        const now = new Date().getTime();
+        const timeRemaining = targetDate - now;
+
+        if (timeRemaining < 0) {
+            const dayEl = document.querySelector('.countdown-days');
+            const hourEl = document.querySelector('.countdown-hours');
+            const minuteEl = document.querySelector('.countdown-minutes');
+            const secondEl = document.querySelector('.countdown-seconds');
+            
+            if (dayEl) dayEl.textContent = '00';
+            if (hourEl) hourEl.textContent = '00';
+            if (minuteEl) minuteEl.textContent = '00';
+            if (secondEl) secondEl.textContent = '00';
+            return;
+        }
+
+        const days = Math.floor(timeRemaining / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((timeRemaining % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((timeRemaining % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((timeRemaining % (1000 * 60)) / 1000);
+
+        const dayEl = document.querySelector('.countdown-days');
+        const hourEl = document.querySelector('.countdown-hours');
+        const minuteEl = document.querySelector('.countdown-minutes');
+        const secondEl = document.querySelector('.countdown-seconds');
+        
+        if (dayEl) dayEl.textContent = days.toString().padStart(2, '0');
+        if (hourEl) hourEl.textContent = hours.toString().padStart(2, '0');
+        if (minuteEl) minuteEl.textContent = minutes.toString().padStart(2, '0');
+        if (secondEl) secondEl.textContent = seconds.toString().padStart(2, '0');
+    }
+
+    updateTimer();
+    setInterval(updateTimer, 1000);
+}
+
+// Fixed Gallery Modal Function
+function openGalleryModal(imageSrc, title, description) {
+    // Get the modal element
+    const modalEl = document.getElementById('galleryModal');
+    
+    // Set the image source
+    document.getElementById('modalImage').src = imageSrc;
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalDescription').textContent = description;
+    
+    // Create bootstrap modal instance and show it
+    const modal = new bootstrap.Modal(modalEl);
+    modal.show();
+}
+
+// Initialize countdown when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    startCountdown();
+});
+</script>
+  </body>
+</html>

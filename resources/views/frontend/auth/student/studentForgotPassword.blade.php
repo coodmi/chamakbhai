@@ -1,0 +1,62 @@
+@extends('frontend.master')
+
+@section('content')
+    <!-- login__section__start -->
+    <div class="login-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-8 col-md-8 offset-md-2" data-aos="fade-up">
+
+                    @if (session('success'))
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            <strong>Success!</strong> {{ session('success') }}
+                            <button type="button" class="btn-close shadow-none" data-bs-dismiss="alert"
+                                aria-label="Close"></button>
+                        </div>
+                    @endif
+
+                    @if (session('error'))
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            <strong>Error!</strong> {{ session('error') }}
+                            <button type="button" class="btn-close shadow-none" data-bs-dismiss="alert"
+                                aria-label="Close"></button>
+                        </div>
+                    @endif
+                </div>
+
+                <div class="tab-content tab__content__wrapper" id="myTabContent" data-aos="fade-up">
+                    <div class="tab-pane fade active show" id="login" role="tabpanel" aria-labelledby="login">
+                        <div class="col-xl-8 col-md-8 offset-md-2">
+                            <div class="loginarea__wraper">
+                                <div class="login__heading">
+                                    <h5 class="login__title">Forgot Password</h5>
+                                    <p class="login__description">Don't have an account yet? <a href="#"
+                                            data-bs-toggle="modal" data-bs-target="#registerModal">Sign up for free</a></p>
+                                </div>
+
+                                <form action="{{ route('student.send.otp') }}" method="post">
+                                    @csrf
+                                    <div class="login__form">
+                                        <label class="form__label" for="login_Email">Email</label>
+                                        <input class="common__login__input @error('login_email') is-invalid @enderror"
+                                            id="login_Email" type="email" name="login_email" placeholder="Your email"
+                                            autocomplete="email" />
+                                        @error('login_email')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong><small>{{ $message }}</small></strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                    <div class="login__button">
+                                        <button class="default__button">Get OTP</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- login__section__end -->
+@endsection

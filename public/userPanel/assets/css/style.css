@@ -1,0 +1,16 @@
+:root{
+    --primary-color: #e76a02;
+    --secondary-color: #0d1321; 
+    --c-color: #fff;
+}
+
+.iw-custom-navbar-wrap {
+    background: var(--primary-color);
+}
+
+.content-dashboard-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 25px;
+}
