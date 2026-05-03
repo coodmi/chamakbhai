@@ -7,7 +7,7 @@
 /public/images/slider
 /public/solution
 /storage/*.key
-/vendor
+#/vendor
 .env
 .env.backup
 .env.production

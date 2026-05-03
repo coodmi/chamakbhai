@@ -1,0 +1,11 @@
+{
+    "crimson text": {
+        "normal": "\/home\/u798862479\/domains\/elitepross.com\/public_html\/vendor\/dompdf\/dompdf\/lib\/fonts\/crimson_text_normal_bdc3f0e1ea6bf8b050d4c52f2999b1b3",
+        "600": "crimson_text_600_6d4cb58d8ff3f24e52d760e44b4c3644"
+    },
+    "playfair display": {
+        "normal": "\/home\/u798862479\/domains\/elitepross.com\/public_html\/vendor\/dompdf\/dompdf\/lib\/fonts\/playfair_display_normal_ec27347baaef350a626d943a8fab74c6",
+        "bold": "\/home\/u798862479\/domains\/elitepross.com\/public_html\/vendor\/dompdf\/dompdf\/lib\/fonts\/playfair_display_bold_1e531eb7e3e1e9744697b9dd01c254b4",
+        "900": "playfair_display_900_50fdbe4bbbec819ad655c1852fc26931"
+    }
+}
